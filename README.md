@@ -12,6 +12,8 @@ Hands-on AppSec write-ups — Android pentesting, mobile RE, web security, and C
 | Challenge | Platform | Bug Class | Status |
 |---|---|---|---|
 | [LeakyJar — June 2026 Bonus](ctf/LeakyJar-Intigriti-June2026/) | Intigriti | CSRF (CWE-352) | Accepted ✅ |
+| [Return Path](ctf/return-path/) | Custom CTF | Buffer Overflow → ret2win (CWE-121) | Solved ✅ |
+| [The Final Transmission](ctf/the-final-transmission/) | Custom CTF | Forensics / Archive Chain / XOR Crypto | Solved ✅ |
 
 ## Android / Mobile
 
